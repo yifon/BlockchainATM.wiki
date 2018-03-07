@@ -1,7 +1,7 @@
 ## 由来：
 -------------------
 首先，本人来自于银行的ATM系统前端开发团队，2017年11月中旬公司发起了以物联网、大数据、人工只能、区块链等为主题的首届科技创新大赛，团队成员Charles (github id: charlesgao12)，提出了自己的原型设计，当前ATM的跨行跨地交易，实际上要通过银联、visa、mater等中间机构做交易中转并收取客人手续费，实际上手续费是很高的.
-https://github.com/yifon/BlockchainATM/blob/master/design/%E4%BC%A0%E7%BB%9FATM%E7%B3%BB%E7%BB%9F.png  
+![传统ATM的中间中转机构](https://github.com/yifon/BlockchainATM/blob/master/design/%E4%BC%A0%E7%BB%9FATM%E7%B3%BB%E7%BB%9F.png)   
 所以他提出想要搭建基于区块链的ATM交易平台，用这个平台取代银联等第三方机构的作用，实现交易从ATM到客人所属银行的交易直连。  
 接着他开始组建团队。团队的开发成员主要有3人，分工切成：前端设计／开发，区块链核心层设计／开发，后台系统设计／开发。本人主要负责前端部分。这里主要用3家银行为代表，分别为A,B,C银行，每家银行各有两台ATM在区块链上运行，分别为A001,A002;B001,B002;C001,C002
 ![原型设计2](https://github.com/yifon/BlockchainATM/blob/master/design/%E5%8E%9F%E5%9E%8B2.png)  
