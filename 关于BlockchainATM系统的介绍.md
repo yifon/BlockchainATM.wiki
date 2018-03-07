@@ -37,15 +37,15 @@ demo：比较可惜，由于阿里云服务器的回收，暂时已经下线
 -------------------
 # 后台维护系统功能： 
 ------------------- 
-### 1.ATM注册：  
+### 1.ATM注册（blur区块链账户时要ajax查询其是否在区块链中存在）：  
 ![ATM信息录入页](https://github.com/yifon/BlockchainATM/blob/master/design/ATM%E4%BF%A1%E6%81%AF%E5%BD%95%E5%85%A5%E9%A1%B5.png)  
 ### 2.ATM信息修改页(此部分要根据已有信息进行预填充，还有一些比较细节的数据库交互设计请参考代码)： 
 ![ATM信息修改页](https://github.com/yifon/BlockchainATM/blob/master/design/ATM%E4%BF%A1%E6%81%AF%E4%BF%AE%E6%94%B9%E9%A1%B5.png)    
-### 3.ATM信息列表页（此处的余额是实际的区块链账户余额，账户状态是查询账户是否存在）：  
+### 3.ATM信息列表页（账户状态是查询账户是否存在）：  
 ![ATM信息列表页](https://github.com/yifon/BlockchainATM/blob/master/design/ATM%E5%88%97%E8%A1%A8%E9%A1%B5.png)    
-### 4.ATM详情页(此部分其实就是把未在列表页展示的部分展示了)：  
+### 4.ATM详情页(此部分其实就是把未在列表页展示的部分展示了，此处的余额是实际的区块链账户余额，)：  
 ![ATM详情页](https://github.com/yifon/BlockchainATM/blob/master/design/ATM%E8%AF%A6%E6%83%85%E9%A1%B5.png)    
-### 5.银行卡信息录入页，就是客人信息录入页：  
+### 5.银行卡信息录入页，就是客人信息录入页（blur区块链账户时要ajax查询其是否在区块链中存在）：  
 ![银行卡信息录入页](https://github.com/yifon/BlockchainATM/blob/master/design/%E9%93%B6%E8%A1%8C%E5%8D%A1%E4%BF%A1%E6%81%AF%E5%BD%95%E5%85%A5%E9%A1%B5.png)    
 ### 6.银行卡信息修改页(此部分要根据已有信息进行预填充，还有一些比较细节的数据库交互设计请参考代码)：  
 ![银行卡信息修改页](https://github.com/yifon/BlockchainATM/blob/master/design/%E9%93%B6%E8%A1%8C%E5%8D%A1%E4%BF%A1%E6%81%AF%E4%BF%AE%E6%94%B9%E9%A1%B5.png)  
